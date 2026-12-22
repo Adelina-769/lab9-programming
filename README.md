@@ -20,6 +20,8 @@
 | 2 | Поиск уникальных IP | `2.py` | `2.cpp` |
 | 3 | Бесконечный генератор Фибоначчи | `3.py` | `3.cpp` |
 | 4 | Пересечение списков (вариант 4) | `4.py` | `4.cpp` |
+|5| Инвентарь (СР №1) | `my_work/5.py` | `my_work/5.cpp` |
+|6| Генератор `batch_generator` (СР №3) | `my_work/6.py` | `my_work/6.cpp` |
 
 ## Как запустить
 
@@ -29,6 +31,8 @@ python 1.py
 python 2.py
 python 3.py
 python 4.py
+python my_work/5.py
+python my_work/6.py
 ```
 
 ### C++
@@ -38,10 +42,14 @@ g++ 1.cpp -o 1
 g++ 2.cpp -o 2
 g++ 3.cpp -o 3
 g++ 4.cpp -o 4
+g++ my_work/5.cpp -o 5
+g++ my_work/6.cpp -o 6
 
 # Запуск
 ./1
 ./2
 ./3
 ./4
+./5
+./6
 ```
